@@ -1,4 +1,5 @@
 # User
 ## register
 - Url
-POST `/api/user/register`
+
+  POST `/api/user/register`
